@@ -1,1 +1,2 @@
 # lists
+Built a custom generic list library in C# featuring two distinct implementations of the List Abstract Data Type: a dynamic Array_List<T> and a singly Linked_List<T>. The larger purpose of this project was to explore and compare how different memory layouts handle dynamic collections, specifically, how contiguous array resizing compares to node-based pointer manipulation, which is foundational for managing dynamic data like game object lists, inventories, or application records.
